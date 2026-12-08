@@ -10,10 +10,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FaiBau UG (haftungsbeschränkt) – Wir bauen Hours für Berlin</title>
+<title>FaiBau UG (haftungsbeschränkt) – Wir bauen Hours</title>
 <meta name="description" content="FaiBau UG (haftungsbeschränkt) aus Berlin entwickelt Hours: eine Gemeinschaft, in der wir einander unsere Fähigkeiten in Stunden anbieten. Impressum und Datenschutz auf dieser Seite.">
 <link rel="canonical" href="https://faibau.de/">
-<meta property="og:title" content="FaiBau UG (haftungsbeschränkt) – Wir bauen Hours für Berlin">
+<meta property="og:title" content="FaiBau UG (haftungsbeschränkt) – Wir bauen Hours">
 <meta property="og:description" content="FaiBau UG (haftungsbeschränkt) aus Berlin entwickelt Hours: eine Gemeinschaft, in der wir einander unsere Fähigkeiten in Stunden anbieten. Impressum und Datenschutz auf dieser Seite.">
 <meta property="og:url" content="https://faibau.de/">
 <meta property="og:type" content="website">
@@ -49,6 +49,8 @@ html { scroll-behavior:smooth; }
 .fb .lang button[aria-pressed="true"] { background:var(--fg); color:var(--bg); }
 .fb .hero { padding-block:48px 64px; display:grid; grid-template-columns:1.25fr 1fr; gap:48px; align-items:center; }
 .fb .hero > * { min-width:0; }
+.fb .hours-logo { display:inline-block; margin-bottom:24px; border-radius:22px; }
+.fb .hours-logo img { display:block; width:96px; height:96px; border-radius:22px; }
 .fb .eyebrow { font:500 13px/1 var(--mono); letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); margin-bottom:18px; }
 .fb .hero h1 { font-size:clamp(38px, 6vw, 64px); line-height:1.02; letter-spacing:-0.035em; font-weight:800; }
 .fb .hero h1 em { font-style:normal; background:var(--lime); color:var(--on-lime); padding:0 0.12em; border-radius:0.12em; }
@@ -68,8 +70,9 @@ html { scroll-behavior:smooth; }
 .fb .band { background:var(--lime); color:var(--on-lime); }
 .fb .band .wrap { padding-block:64px; }
 .fb .band h2 { font-size:clamp(28px, 4vw, 40px); letter-spacing:-0.02em; max-width:24ch; font-weight:800; }
-.fb .steps { display:grid; grid-template-columns:repeat(3, 1fr); gap:32px; margin-top:36px; }
-.fb .steps > div { min-width:0; }
+.fb .steps { display:grid; grid-template-columns:repeat(4, 1fr); gap:32px; margin:36px 0 0; padding:0; list-style:none; }
+.fb .steps > li { min-width:0; }
+@media (max-width:960px) { .fb .steps { grid-template-columns:repeat(2, 1fr); } }
 .fb .steps .n { font:500 13px/1 var(--mono); margin-bottom:10px; display:block; }
 .fb .steps h3 { font-size:21px; margin-bottom:8px; font-weight:700; }
 .fb .steps p { font-size:16px; }
@@ -125,10 +128,11 @@ html { scroll-behavior:smooth; }
 <main>
 <section class="wrap hero" aria-labelledby="fb-hero-title">
   <div>
+    <a class="hours-logo" href="https://hours.berlin"><img src="hours-logo.png" width="96" height="96" alt="Hours: the word hours, handwritten in white on lime green"></a>
     <p class="eyebrow">FaiBau UG (haftungsbeschränkt) · Berlin</p>
     <h1 id="fb-hero-title"><span lang="de">Wir bauen <em>Hours</em>, die Gemeinschaft, in der wir Fähigkeiten anbieten.</span><span lang="en">We build <em>Hours</em>, the skill offering community.</span></h1>
-    <p class="lead" lang="de">Eine Gemeinschaft in Berlin, in der wir einander unsere Fähigkeiten in Stunden anbieten. Eine Stunde Hilfe ist eine Stunde wert, egal wer du bist.</p>
-    <p class="lead" lang="en">A community in Berlin where we offer our skills to each other in hours. One hour of help is worth one hour, whoever you are.</p>
+    <p class="lead" lang="de">Eine Gemeinschaft, die in Berlin begonnen hat und allen offensteht, wo auch immer sie leben. Wir bieten einander unsere Fähigkeiten in Stunden an. Eine Stunde Hilfe ist eine Stunde wert, egal wer du bist.</p>
+    <p class="lead" lang="en">A community that started in Berlin and is open to everyone, wherever they live. We offer our skills to each other in hours. One hour of help is worth one hour, whoever you are.</p>
     <div class="actions">
       <a class="btn primary" href="https://hours.berlin"><span lang="de">Zur Hours-Website</span><span lang="en">Visit the Hours website</span></a>
       <a class="btn" href="#hours"><span lang="de">So funktioniert's</span><span lang="en">How it works</span></a>
@@ -148,27 +152,33 @@ html { scroll-behavior:smooth; }
 
 <section class="band" id="hours" aria-labelledby="fb-hours-title">
   <div class="wrap">
-    <h2 id="fb-hours-title"><span lang="de">Eine Gemeinschaft, die auf Angeboten aufbaut</span><span lang="en">A community built on what people offer</span></h2>
-    <div class="steps">
-      <div>
-        <span class="n"><span lang="de">1 · Anbieten</span><span lang="en">1 · Offer</span></span>
-        <h3><span lang="de">Sag, was du kannst</span><span lang="en">Say what you can do</span></h3>
-        <p lang="de">Ein Fahrrad reparieren, eine Sprache beibringen, einen Brief übersetzen. Dein Angebot ist dein Können.</p>
-        <p lang="en">Fix a bike, teach a language, translate a letter. Your offer is your skill.</p>
-      </div>
-      <div>
-        <span class="n"><span lang="de">2 · Vereinbaren</span><span lang="en">2 · Agree</span></span>
-        <h3><span lang="de">Ein HourDeal entsteht</span><span lang="en">Make an HourDeal</span></h3>
-        <p lang="de">Ein anderes Mitglied wählt dein Angebot. Ihr einigt euch auf Zeit, Ort und Stunden.</p>
-        <p lang="en">Another member picks your offer. You agree on a time, a place and how many hours.</p>
-      </div>
-      <div>
-        <span class="n"><span lang="de">3 · Bestätigen</span><span lang="en">3 · Confirm</span></span>
-        <h3><span lang="de">Die Stunden wechseln</span><span lang="en">Hours change hands</span></h3>
-        <p lang="de">Wenn ihr beide bestätigt, werden die Stunden gebucht. Deine gibst du für das Angebot eines anderen Mitglieds aus.</p>
-        <p lang="en">When you both confirm, the hours move. Spend yours on someone else's offer.</p>
-      </div>
-    </div>
+    <h2 id="fb-hours-title"><span lang="de">So funktioniert es</span><span lang="en">How it works</span></h2>
+    <ol class="steps">
+      <li>
+        <span class="n">1</span>
+        <h3><span lang="de">Stunde anbieten</span><span lang="en">Offer an hour</span></h3>
+        <p lang="de">Such dir eine Idee aus oder schreib dein eigenes: Spazieren gehen, Sprachen, Musik, Reparaturen, Gartenarbeit und vieles mehr.</p>
+        <p lang="en">Pick an idea or write your own: walking, languages, music, repairs, gardening and much more.</p>
+      </li>
+      <li>
+        <span class="n">2</span>
+        <h3><span lang="de">Angebot annehmen</span><span lang="en">Accept an offer</span></h3>
+        <p lang="de">Entdecke, was andere anbieten.</p>
+        <p lang="en">Discover what others offer.</p>
+      </li>
+      <li>
+        <span class="n">3</span>
+        <h3><span lang="de">HourDeal vereinbaren</span><span lang="en">Agree on an HourDeal</span></h3>
+        <p lang="de">Wählt 1, 2 oder 3 Stunden, Zeit und Ort und schreibt euch in der App. Trefft euch und bestätigt die Stunden gemeinsam.</p>
+        <p lang="en">Choose 1, 2 or 3 hours, a time and a place, and chat in the app. Meet, and confirm the hours together.</p>
+      </li>
+      <li>
+        <span class="n">4</span>
+        <h3><span lang="de">Referenz schreiben</span><span lang="en">Leave a reference</span></h3>
+        <p lang="de">Danach schreibt ihr ein paar freundliche Worte übereinander. Referenzen schaffen Vertrauen in der Gemeinschaft.</p>
+        <p lang="en">Afterwards you write a few kind words about each other. References build trust in the community.</p>
+      </li>
+    </ol>
   </div>
 </section>
 
