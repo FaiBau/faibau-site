@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<!--
+  FaiBau UG one-pager (faibau.de). Published on GitHub Pages from the public repo FaiBau/faibau-site;
+  the source of truth is faibau-site/ in FaiBau/hours-app. Moved from Softr (faibau.softr.app) on 2026-12-08:
+  same text and layout, privacy section 2 and the processor table now name GitHub instead of Softr.
+  No cookies, no browser storage, no external requests. The DE/EN switch is a small inline script;
+  without JavaScript the page shows German.
+-->
+<html lang="de" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FaiBau UG (haftungsbeschränkt) – Wir bauen Hours für Berlin</title>
+<meta name="description" content="FaiBau UG (haftungsbeschränkt) aus Berlin entwickelt Hours: eine Gemeinschaft, in der wir einander unsere Fähigkeiten in Stunden anbieten. Impressum und Datenschutz auf dieser Seite.">
+<link rel="canonical" href="https://faibau.de/">
+<meta property="og:title" content="FaiBau UG (haftungsbeschränkt) – Wir bauen Hours für Berlin">
+<meta property="og:description" content="FaiBau UG (haftungsbeschränkt) aus Berlin entwickelt Hours: eine Gemeinschaft, in der wir einander unsere Fähigkeiten in Stunden anbieten. Impressum und Datenschutz auf dieser Seite.">
+<meta property="og:url" content="https://faibau.de/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FaiBau.de">
+<meta property="og:image" content="https://faibau.de/faibau-logo.jpg">
+<link rel="icon" href="faibau-logo.jpg" type="image/jpeg">
+<style>
+html, body { margin:0; padding:0; }
+* { box-sizing:border-box; }
+.fb { --bg:#F7F7F7; --surface:#FFFFFF; --fg:#111111; --muted:#565A50; --line:#E3E5DC; --lime:#9FC93A; --on-lime:#111111; --plus:#3B6E14; --minus:#9A2B1E;
+  --display: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  background:var(--bg); color:var(--fg); font:400 17px/1.6 var(--body); min-height:100vh; }
+html[data-lang="de"] [lang="en"], html[data-lang="en"] [lang="de"] { display:none !important; }
+html { scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+.fb .wrap { max-width:960px; margin:0 auto; padding-left:max(20px, env(safe-area-inset-left, 0px)); padding-right:max(20px, env(safe-area-inset-right, 0px)); }
+.fb a { color:inherit; text-decoration:underline; text-underline-offset:3px; }
+.fb a:focus-visible, .fb button:focus-visible { outline:3px solid var(--lime); outline-offset:3px; border-radius:4px; }
+.fb h1, .fb h2, .fb h3 { font-family:var(--display); text-wrap:balance; margin:0; }
+.fb p { margin:0; }
+.fb .topbar { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-block:22px; }
+.fb .mark { font-family:var(--display); font-weight:800; font-size:22px; letter-spacing:-0.02em; text-decoration:none; display:inline-flex; align-items:center; gap:12px; }
+.fb .mark span span { font-weight:500; color:var(--muted); }
+.fb .mark img { height:44px; width:auto; display:block; border-radius:6px; }
+.fb .head-right { display:flex; align-items:center; gap:24px; }
+.fb nav { display:flex; gap:20px; font-size:15px; flex-wrap:wrap; }
+.fb nav a { text-decoration:none; color:var(--muted); }
+.fb nav a:hover { color:var(--fg); }
+.fb .lang { display:inline-flex; border:1.5px solid var(--fg); border-radius:999px; overflow:hidden; }
+.fb .lang button { font:600 13px/1 var(--mono); min-height:40px; min-width:48px; padding:0 12px; border:0; background:transparent; color:var(--fg); cursor:pointer; }
+.fb .lang button[aria-pressed="true"] { background:var(--fg); color:var(--bg); }
+.fb .hero { padding-block:48px 64px; display:grid; grid-template-columns:1.25fr 1fr; gap:48px; align-items:center; }
+.fb .hero > * { min-width:0; }
+.fb .eyebrow { font:500 13px/1 var(--mono); letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); margin-bottom:18px; }
+.fb .hero h1 { font-size:clamp(38px, 6vw, 64px); line-height:1.02; letter-spacing:-0.035em; font-weight:800; }
+.fb .hero h1 em { font-style:normal; background:var(--lime); color:var(--on-lime); padding:0 0.12em; border-radius:0.12em; }
+.fb .lead { margin-top:22px; font-size:19px; color:var(--muted); max-width:36ch; }
+.fb .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+.fb .btn { display:inline-flex; align-items:center; min-height:48px; padding:0 22px; border-radius:999px; font-weight:600; text-decoration:none; border:1.5px solid var(--fg); }
+.fb .btn.primary { background:var(--fg); color:var(--bg); }
+.fb .ledger { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:22px; font-family:var(--mono); font-size:14px; }
+.fb .ledger h3 { font:600 13px/1 var(--body); letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); margin-bottom:14px; }
+.fb .row { display:grid; grid-template-columns:1fr auto; gap:12px; padding:10px 0; border-top:1px dashed var(--line); font-variant-numeric:tabular-nums; }
+.fb .row.first { border-top:0; }
+.fb .row small { display:block; color:var(--muted); font-size:12px; }
+.fb .plus { color:var(--plus); font-weight:600; }
+.fb .minus { color:var(--minus); font-weight:600; }
+.fb .total { border-top:1.5px solid var(--fg); margin-top:6px; padding-top:12px; display:flex; justify-content:space-between; font-weight:600; }
+.fb .ledger .note { margin-top:12px; font:400 12px/1.4 var(--body); color:var(--muted); }
+.fb .band { background:var(--lime); color:var(--on-lime); }
+.fb .band .wrap { padding-block:64px; }
+.fb .band h2 { font-size:clamp(28px, 4vw, 40px); letter-spacing:-0.02em; max-width:24ch; font-weight:800; }
+.fb .steps { display:grid; grid-template-columns:repeat(3, 1fr); gap:32px; margin-top:36px; }
+.fb .steps > div { min-width:0; }
+.fb .steps .n { font:500 13px/1 var(--mono); margin-bottom:10px; display:block; }
+.fb .steps h3 { font-size:21px; margin-bottom:8px; font-weight:700; }
+.fb .steps p { font-size:16px; }
+.fb .plain .wrap { padding-block:64px; display:grid; grid-template-columns:1fr 1.6fr; gap:48px; }
+.fb .plain .wrap > * { min-width:0; }
+.fb .plain h2 { font-size:28px; letter-spacing:-0.01em; font-weight:800; }
+.fb .plain h2 small { display:block; font-size:16px; font-weight:500; color:var(--muted); margin-top:4px; }
+.fb .text { display:flex; flex-direction:column; gap:16px; max-width:64ch; }
+.fb .plain + .plain .wrap { border-top:1px solid var(--line); }
+.fb dl.facts { display:grid; grid-template-columns:max-content 1fr; gap:10px 24px; margin:0; font-size:16px; }
+.fb dl.facts dt { color:var(--muted); }
+.fb dl.facts dd { margin:0; min-width:0; overflow-wrap:anywhere; }
+.fb .policy { font-size:16px; }
+.fb .policy h3 { font-size:19px; margin-top:12px; font-weight:700; }
+.fb .policy ul { margin:0; padding-left:1.2em; list-style:disc; display:flex; flex-direction:column; gap:6px; }
+.fb .policy .stand { font:400 13px/1.4 var(--mono); color:var(--muted); }
+.fb .tablewrap { overflow-x:auto; }
+.fb table { border-collapse:collapse; width:100%; font-size:15px; min-width:520px; }
+.fb th, .fb td { text-align:left; vertical-align:top; padding:8px 10px 8px 0; border-bottom:1px solid var(--line); }
+.fb th { font-weight:600; color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:0.05em; }
+.fb .foot { border-top:1px solid var(--line); }
+.fb .foot .wrap { padding-block:28px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:14px; color:var(--muted); }
+.fb .foot nav a { color:var(--muted); }
+@media (max-width:760px) {
+  .fb .hero, .fb .plain .wrap { grid-template-columns:1fr; gap:28px; }
+  .fb .steps { grid-template-columns:1fr; gap:24px; }
+  .fb .hero { padding-block:24px 48px; }
+  .fb nav.top { display:none; }
+}
+</style>
+</head>
+<body>
+<div class="fb" id="top">
+<header class="wrap topbar">
+  <a class="mark" href="#top" aria-label="FaiBau UG">
+    <img src="faibau-logo.jpg" alt="" width="54" height="44">
+    <span>FaiBau <span>UG</span></span>
+  </a>
+  <div class="head-right">
+    <nav class="top" aria-label="Hauptmenü / Main">
+      <a href="#hours">Hours</a>
+      <a href="#about"><span lang="de">Über uns</span><span lang="en">About</span></a>
+      <a href="#impressum"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a>
+      <a href="#datenschutz"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Sprache / Language">
+      <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero" aria-labelledby="fb-hero-title">
+  <div>
+    <p class="eyebrow">FaiBau UG (haftungsbeschränkt) · Berlin</p>
+    <h1 id="fb-hero-title"><span lang="de">Wir bauen <em>Hours</em>, die Gemeinschaft, in der wir Fähigkeiten anbieten.</span><span lang="en">We build <em>Hours</em>, the skill offering community.</span></h1>
+    <p class="lead" lang="de">Eine Gemeinschaft in Berlin, in der wir einander unsere Fähigkeiten in Stunden anbieten. Eine Stunde Hilfe ist eine Stunde wert, egal wer du bist.</p>
+    <p class="lead" lang="en">A community in Berlin where we offer our skills to each other in hours. One hour of help is worth one hour, whoever you are.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://hours.berlin"><span lang="de">Zur Hours-Website</span><span lang="en">Visit the Hours website</span></a>
+      <a class="btn" href="#hours"><span lang="de">So funktioniert's</span><span lang="en">How it works</span></a>
+    </div>
+  </div>
+  <aside class="ledger" aria-labelledby="fb-ledger-title">
+    <h3 id="fb-ledger-title"><span lang="de">Stundenkonto (Beispiel)</span><span lang="en">A member's balance (example)</span></h3>
+    <div class="row first"><span><span lang="de">Fahrrad reparieren für Lena</span><span lang="en">Bike repair for Lena</span><small><span lang="de">Angebot · Neukölln</span><span lang="en">Offer · Neukölln</span></small></span><span class="plus">+2 h</span></div>
+    <div class="row"><span><span lang="de">Deutsch-Konversation</span><span lang="en">German conversation</span><small><span lang="de">Angebot · online</span><span lang="en">Offer · online</span></small></span><span class="plus">+1 h</span></div>
+    <div class="row"><span><span lang="de">Hilfe beim Sofa-Tragen</span><span lang="en">Help moving a sofa</span><small><span lang="de">Angenommenes Angebot · Wedding</span><span lang="en">Accepted offer · Wedding</span></small></span><span class="minus">−1 h</span></div>
+    <div class="row"><span><span lang="de">Fotos für eine Website</span><span lang="en">Website photos</span><small><span lang="de">Angenommenes Angebot · Kreuzberg</span><span lang="en">Accepted offer · Kreuzberg</span></small></span><span class="minus">−3 h</span></div>
+    <div class="total"><span><span lang="de">Kontostand</span><span lang="en">Balance</span></span><span>−1 h</span></div>
+    <p class="note" lang="de">HourDeals laufen in ganzen Stunden: 1, 2 oder 3.</p>
+    <p class="note" lang="en">HourDeals are booked in whole hours: 1, 2 or 3.</p>
+  </aside>
+</section>
+
+<section class="band" id="hours" aria-labelledby="fb-hours-title">
+  <div class="wrap">
+    <h2 id="fb-hours-title"><span lang="de">Eine Gemeinschaft, die auf Angeboten aufbaut</span><span lang="en">A community built on what people offer</span></h2>
+    <div class="steps">
+      <div>
+        <span class="n"><span lang="de">1 · Anbieten</span><span lang="en">1 · Offer</span></span>
+        <h3><span lang="de">Sag, was du kannst</span><span lang="en">Say what you can do</span></h3>
+        <p lang="de">Ein Fahrrad reparieren, eine Sprache beibringen, einen Brief übersetzen. Dein Angebot ist dein Können.</p>
+        <p lang="en">Fix a bike, teach a language, translate a letter. Your offer is your skill.</p>
+      </div>
+      <div>
+        <span class="n"><span lang="de">2 · Vereinbaren</span><span lang="en">2 · Agree</span></span>
+        <h3><span lang="de">Ein HourDeal entsteht</span><span lang="en">Make an HourDeal</span></h3>
+        <p lang="de">Ein anderes Mitglied wählt dein Angebot. Ihr einigt euch auf Zeit, Ort und Stunden.</p>
+        <p lang="en">Another member picks your offer. You agree on a time, a place and how many hours.</p>
+      </div>
+      <div>
+        <span class="n"><span lang="de">3 · Bestätigen</span><span lang="en">3 · Confirm</span></span>
+        <h3><span lang="de">Die Stunden wechseln</span><span lang="en">Hours change hands</span></h3>
+        <p lang="de">Wenn ihr beide bestätigt, werden die Stunden gebucht. Deine gibst du für das Angebot eines anderen Mitglieds aus.</p>
+        <p lang="en">When you both confirm, the hours move. Spend yours on someone else's offer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plain" aria-labelledby="fb-app-title">
+  <div class="wrap">
+    <h2 id="fb-app-title"><span lang="de">Die Hours-App</span><span lang="en">The Hours app</span></h2>
+    <div class="text">
+      <p lang="de">Hours begann als Web-App für eine kleine Gruppe in Berlin. Jetzt entsteht daraus eine App, zuerst für Android; das iPhone folgt. Vertrauen wächst dort durch Bürgschaften und Referenzen anderer Mitglieder.</p>
+      <p lang="en">Hours started as a web app for a small group of Berliners. We are now building it as a mobile app, first for Android with iPhone to follow, with trust built through vouches and references from other members.</p>
+      <p lang="de">Bis die App in den Stores ist, nutzt die Community weiter <a href="https://hours-berlin.softr.app">hours-berlin.softr.app</a>. Zum Start findest du die Store-Links hier.</p>
+      <p lang="en">Until the app is in the stores, the community keeps using <a href="https://hours-berlin.softr.app">hours-berlin.softr.app</a>. Store links will appear here at launch.</p>
+    </div>
+  </div>
+</section>
+
+<section class="plain" id="about" aria-labelledby="fb-about-title">
+  <div class="wrap">
+    <h2 id="fb-about-title"><span lang="de">Über FaiBau</span><span lang="en">About FaiBau</span></h2>
+    <div class="text">
+      <p lang="de">Die FaiBau UG (haftungsbeschränkt) ist ein kleines Berliner Unternehmen, gegründet 2024. Heute macht es genau eine Sache: Es entwickelt und betreibt Hours.</p>
+      <p lang="en">FaiBau UG (haftungsbeschränkt) is a small Berlin company founded in 2024. Today it does one thing: it develops and runs Hours.</p>
+      <p><span lang="de">Fragen, Presse oder Partnerschaften:</span><span lang="en">Questions, press or partnerships:</span> <strong>fai@faibau.de</strong></p>
+    </div>
+  </div>
+</section>
+
+<section class="plain" id="impressum" aria-labelledby="fb-imp-title">
+  <div class="wrap">
+    <h2 id="fb-imp-title"><span lang="de">Impressum</span><span lang="en">Legal notice</span><small>§ 5 DDG</small></h2>
+    <dl class="facts">
+      <dt><span lang="de">Anbieter</span><span lang="en">Company</span></dt><dd>FaiBau UG (haftungsbeschränkt)</dd>
+      <dt><span lang="de">Anschrift</span><span lang="en">Address</span></dt><dd>c/o Herrn Muhammad Faisal ElAzzazy<br>Cottbusser Straße 56<br>12627 Berlin</dd>
+      <dt><span lang="de">Geschäftsführer</span><span lang="en">Managing director</span></dt><dd>Muhammad Faisal ElAzzazy</dd>
+      <dt>Register</dt><dd>Amtsgericht Charlottenburg, HRB 264463 B</dd>
+      <dt>E-Mail</dt><dd>fai@faibau.de</dd>
+      <dt><span lang="de">Telefon</span><span lang="en">Phone</span></dt><dd>+49 176 28580322</dd>
+      <dt><span lang="de">USt-IdNr.</span><span lang="en">VAT ID</span></dt><dd>DE369936991 (§ 27a UStG)</dd>
+      <dt><span lang="de">Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV)</span><span lang="en">Responsible for content (§ 18(2) MStV)</span></dt><dd><span lang="de">Muhammad Faisal ElAzzazy, Anschrift wie oben</span><span lang="en">Muhammad Faisal ElAzzazy, address as above</span></dd>
+    </dl>
+  </div>
+</section>
+
+<section class="plain" id="datenschutz" aria-labelledby="fb-ds-title">
+  <div class="wrap">
+    <h2 id="fb-ds-title"><span lang="de">Datenschutzerklärung</span><span lang="en">Privacy policy</span><small><span lang="de">für faibau.de und die Hours-App</span><span lang="en">for faibau.de and the Hours app</span></small></h2>
+
+    <div class="text policy" lang="de">
+      <p class="stand">Stand: 8. Dezember 2026</p>
+      <h3>1. Verantwortlicher</h3>
+      <p>FaiBau UG (haftungsbeschränkt), c/o Herrn Muhammad Faisal ElAzzazy, Cottbusser Straße 56, 12627 Berlin, E-Mail: fai@faibau.de. Ein Datenschutzbeauftragter ist nicht benannt, weil wir dazu nicht verpflichtet sind. Fragen zum Datenschutz schickst du an dieselbe Adresse.</p>
+      <h3>2. Diese Website</h3>
+      <p>faibau.de wird über GitHub Pages (GitHub, Inc.) bereitgestellt. Wenn du die Seite aufrufst, speichert GitHub technisch nötige Daten wie IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem zur Sicherheit in seinen Server-Logs; wir sehen diese Logs nicht. Das dient dem sicheren Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Diese Website setzt keine Cookies, speichert nichts in deinem Browser und lädt keine Schriften, Skripte oder Bilder von anderen Unternehmen. Wir nutzen keine Analyse- oder Werbedienste.</p>
+      <h3>3. Die Hours-App: welche Daten wir verarbeiten</h3>
+      <ul>
+        <li><strong>Konto:</strong> E-Mail-Adresse und Passwort (nur verschlüsselt gespeichert), Zeitpunkt der Registrierung.</li>
+        <li><strong>Öffentliches Profil</strong> (nur für angemeldete Mitglieder sichtbar): Benutzername, Anzeigename, Text über dich, Profilfoto, Postleitzahl, Ort und Land, Vertrauensstufe, Bürgschaften und Referenzen.</li>
+        <li><strong>Private Angaben</strong> (freiwillig, nur für dich und Administratoren von Hours sichtbar): vollständiger Name, Telefonnummer, Straße und ob du eine Haftpflichtversicherung hast (nur Ja oder Nein, für eine Umfrage; du kannst die Frage offen lassen). Name, Telefonnummer und Straße nutzen wir, um bei Problemen zwischen Mitgliedern helfen zu können.</li>
+        <li><strong>Inhalte und Aktivität:</strong> deine Angebote und Anfragen, HourDeals mit Zeit, Ort und Notiz, Stundenbuchungen, Chat-Nachrichten, Referenzen, Bürgschaften, Meldungen, Umfrageantworten und Benachrichtigungen.</li>
+        <li><strong>Protokoll:</strong> wichtige Schritte wie Freigaben, Rollenwechsel, Korrekturen und Streitfälle, damit Entscheidungen nachvollziehbar bleiben.</li>
+      </ul>
+      <p>Wir nutzen in der App keine Werbung, kein Tracking und keine Analyse-Dienste. Stunden sind kein Geld; es findet kein Zahlungsverkehr in der App statt.</p>
+      <p><strong>Gesundheitsdaten:</strong> Hours fragt nicht nach Gesundheitsdaten (Art. 9 DSGVO). Wir bitten Mitglieder, keine Gesundheitsangaben wie Krankheiten, Diagnosen, Medikamente oder Angaben zur psychischen Gesundheit über sich oder andere in Profilen, Einträgen, HourDeal-Notizen oder Referenzen zu teilen. Wird ein Inhalt mit Gesundheitsangaben gemeldet, entfernen wir ihn.</p>
+      <h3>4. Zwecke und Rechtsgrundlagen</h3>
+      <ul>
+        <li>Bereitstellung der Mitgliedschaft und aller App-Funktionen, also Profil, Angebote, HourDeals, Stundenkonto und Nachrichten: Art. 6 Abs. 1 lit. b DSGVO (Vertrag).</li>
+        <li>Sicherheit, Moderation, Schutz vor Missbrauch und Klärung von Streitfällen: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren, fairen Community).</li>
+        <li>E-Mails zur Anmeldung, Bestätigung und zum Zurücksetzen des Passworts: Art. 6 Abs. 1 lit. b DSGVO.</li>
+        <li>Aufbewahrung, wenn ein Gesetz sie verlangt: Art. 6 Abs. 1 lit. c DSGVO.</li>
+      </ul>
+      <h3>5. Wer deine Daten sieht</h3>
+      <p>Andere Mitglieder sehen dein öffentliches Profil, deine veröffentlichten Einträge und sichtbare Referenzen. HourDeals, Stundenbuchungen und Chats sehen nur die beiden Beteiligten und, wenn nötig, das Moderationsteam. Private Angaben sehen nur du und Administratoren.</p>
+      <p>Wir setzen folgende Dienstleister als Auftragsverarbeiter ein (Art. 28 DSGVO):</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Dienst</th><th>Zweck</th><th>Ort</th></tr></thead>
+        <tbody>
+          <tr><td>Supabase Inc., San Francisco, USA</td><td>Datenbank, Anmeldung, Speicherung von Profilfotos</td><td>Server in Irland (EU). Zugriff aus den USA möglich; abgesichert durch EU-Standardvertragsklauseln</td></tr>
+          <tr><td>Brevo SAS, Paris, Frankreich</td><td>Versand der App-E-Mails (Codes)</td><td>EU</td></tr>
+          <tr><td>GitHub, Inc.</td><td>Hosting dieser Website</td><td>USA (EU-US Data Privacy Framework)</td></tr>
+        </tbody>
+      </table></div>
+      <p>Die App erhältst du über den App Store von Apple oder Google Play. Dort gelten die Datenschutzbestimmungen von Apple bzw. Google.</p>
+      <p>Wir verkaufen keine Daten und geben sie nicht für Werbung weiter.</p>
+      <h3>6. Speicherdauer und Löschung</h3>
+      <p>Wir speichern deine Daten, solange du Mitglied bist. Unter <em>Ich → Konto löschen</em> kannst du dein Konto jederzeit selbst löschen. Dann löschen wir E-Mail, Passwort, Profilangaben, Foto, private Angaben, Chat-Nachrichten und Benachrichtigungen; deine Einträge werden archiviert, Texte deiner Referenzen geleert. Offene HourDeals werden storniert.</p>
+      <p>Abgeschlossene HourDeals und Stundenbuchungen bleiben ohne deinen Namen als „gelöschtes Mitglied“ erhalten, weil die Stundenkonten der anderen Mitglieder davon abhängen.</p>
+      <h3>7. Deine Rechte</h3>
+      <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen aus berechtigtem Interesse (Art. 21 DSGVO). Eine Kopie deiner Daten lädst du in der App unter <em>Ich → Meine Daten herunterladen</em> herunter. Für alles andere schreib an fai@faibau.de.</p>
+      <p>Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der Berliner Beauftragten für Datenschutz und Informationsfreiheit, Alt-Moabit 59–61, 10555 Berlin.</p>
+      <h3>8. Änderungen</h3>
+      <p>Wenn sich die App ändert, passen wir diese Erklärung an. Über wesentliche Änderungen informieren wir in der App.</p>
+    </div>
+
+    <div class="text policy" lang="en">
+      <p class="stand">Last updated: 8 December 2026</p>
+      <h3>1. Controller</h3>
+      <p>FaiBau UG (haftungsbeschränkt), c/o Herrn Muhammad Faisal ElAzzazy, Cottbusser Straße 56, 12627 Berlin, Germany. Email: fai@faibau.de. We have not appointed a data protection officer because we are not required to. Send privacy questions to the same address.</p>
+      <h3>2. This website</h3>
+      <p>faibau.de is hosted on GitHub Pages (GitHub, Inc.). When you visit, GitHub records technically necessary data such as IP address, date and time, the page requested, browser and operating system in its server logs for security; we do not see these logs. This keeps the site secure and running (Art. 6(1)(f) GDPR). This website sets no cookies, stores nothing in your browser and loads no fonts, scripts or images from other companies. We do not use any analytics or advertising services.</p>
+      <h3>3. The Hours app: what data we process</h3>
+      <ul>
+        <li><strong>Account:</strong> email address and password (stored only in hashed form), sign-up date.</li>
+        <li><strong>Public profile</strong> (visible only to signed-in members): username, display name, about text, profile photo, postal code, city and country, trust level, vouches and references.</li>
+        <li><strong>Private details</strong> (optional, visible only to you and Hours administrators): full legal name, phone number, street address, and whether you have liability insurance (yes or no only, for a survey; you can leave it unanswered). We use your name, phone number and address to help when there is a problem between members.</li>
+        <li><strong>Content and activity:</strong> your offers and requests, HourDeals with time, place and note, hour bookings, chat messages, references, vouches, reports, poll answers and notifications.</li>
+        <li><strong>Audit log:</strong> key steps such as approvals, role changes, corrections and disputes, so decisions can be traced.</li>
+      </ul>
+      <p>The app has no advertising, tracking or analytics. Hours are not money, and no payments happen in the app.</p>
+      <p><strong>Health data:</strong> Hours does not ask for health data (Art. 9 GDPR). We ask members not to share health details, such as illness, diagnoses, medication or mental health, about themselves or others in profiles, listings, HourDeal notes or references. If content with health details is reported, we remove it.</p>
+      <h3>4. Purposes and legal bases</h3>
+      <ul>
+        <li>Providing your membership and the app's features, such as profile, offers, HourDeals, balance and messages: Art. 6(1)(b) GDPR (contract).</li>
+        <li>Security, moderation, preventing abuse and settling disputes: Art. 6(1)(f) GDPR (legitimate interest in a safe, fair community).</li>
+        <li>Emails for sign-up, confirmation and password reset: Art. 6(1)(b) GDPR.</li>
+        <li>Retention required by law: Art. 6(1)(c) GDPR.</li>
+      </ul>
+      <h3>5. Who sees your data</h3>
+      <p>Other members see your public profile, your published listings and visible references. HourDeals, hour bookings and chats are visible only to the two people involved and, when needed, to the moderation team. Private details are visible only to you and administrators.</p>
+      <p>We use these service providers as processors (Art. 28 GDPR):</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Service</th><th>Purpose</th><th>Location</th></tr></thead>
+        <tbody>
+          <tr><td>Supabase Inc., San Francisco, USA</td><td>Database, sign-in, profile photo storage</td><td>Servers in Ireland (EU). Access from the US is possible, covered by EU Standard Contractual Clauses</td></tr>
+          <tr><td>Brevo SAS, Paris, France</td><td>Sending the app's emails (codes)</td><td>EU</td></tr>
+          <tr><td>GitHub, Inc.</td><td>Hosting this website</td><td>USA (EU-US Data Privacy Framework)</td></tr>
+        </tbody>
+      </table></div>
+      <p>You get the app from Apple's App Store or Google Play, where Apple's or Google's privacy terms apply.</p>
+      <p>We do not sell data or share it for advertising.</p>
+      <h3>6. Retention and deletion</h3>
+      <p>We keep your data while you are a member. You can delete your account at any time under <em>Me → Delete account</em>. We then delete your email, password, profile details, photo, private details, chat messages and notifications; your listings are archived and the text of your references is cleared. Open HourDeals are cancelled.</p>
+      <p>Completed HourDeals and hour bookings stay, without your name, as "deleted member", because other members' balances depend on them.</p>
+      <h3>7. Your rights</h3>
+      <p>You have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), data portability (Art. 20) and to object to processing based on legitimate interest (Art. 21 GDPR). You can download a copy of your data in the app under <em>Me → Download my data</em>. For anything else, write to fai@faibau.de.</p>
+      <p>You can complain to a data protection authority, for example the Berlin Commissioner for Data Protection and Freedom of Information, Alt-Moabit 59–61, 10555 Berlin.</p>
+      <h3>8. Changes</h3>
+      <p>When the app changes, we update this policy. We tell members about important changes in the app.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 FaiBau UG (haftungsbeschränkt), Berlin</span>
+    <nav aria-label="Rechtliches / Legal">
+      <a href="#impressum"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a>
+      <a href="#datenschutz"><span lang="de">Datenschutz</span><span lang="en">Privacy policy</span></a>
+    </nav>
+  </div>
+</footer>
+</div>
+<script>
+  // Language switch: shows the German or English text. Nothing is stored in the browser.
+  document.querySelectorAll('[data-set-lang]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var lang = button.getAttribute('data-set-lang');
+      document.documentElement.setAttribute('data-lang', lang);
+      document.documentElement.setAttribute('lang', lang);
+      document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b === button));
+      });
+    });
+  });
+</script>
+</body>
+</html>
